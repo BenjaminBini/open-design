@@ -11,6 +11,7 @@ import {
   compareCase,
   diffBoxesFromMask,
   drawBox,
+  isChangedVisualDiff,
   mergeDiffBoxes,
   padBox,
   type DiffBox,
@@ -258,10 +259,17 @@ describe('visual report PNG sizing', () => {
         name: 'visual-good',
         status: 'unchanged',
         diffPixels: 32,
+        diffPixelRatio: 8,
       });
     } finally {
       await rm(workDir, { recursive: true, force: true });
     }
+  });
+
+  test('requires both absolute and relative visual diff thresholds', async () => {
+    expect(isChangedVisualDiff(499, 0.5)).toBe(false);
+    expect(isChangedVisualDiff(25_000, 0.019)).toBe(false);
+    expect(isChangedVisualDiff(25_000, 0.02)).toBe(true);
   });
 
   test('huge-dimension PNG headers fail before decode and upload', async () => {
