@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "beorn-technologies-design-system-mqt7vma3",
+  "title": "Beorn Technologies Design System",
+  "version": "0.1.0",
+  "description": "Reusable Open Design package for Beorn Technologies branded web prototypes, marketing pages, proposal decks, dashboards, and applied interface kits.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

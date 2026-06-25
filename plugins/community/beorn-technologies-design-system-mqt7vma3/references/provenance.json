@@ -1,0 +1,40 @@
+{
+  "candidateId": "73e1a9cb-7c7e-4656-adc3-9dd380d4cb73",
+  "projectId": "ds-rrecreate-attached-claude-design-design-sysy-m-design-system",
+  "runId": "8716b150-de86-4f50-be39-a5063aaac6a5",
+  "conversationId": "0d924f5e-8f71-427c-aeab-0cfdc0a718d2",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1782356790672
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 11094,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 5066,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 1647,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 8499,
+      "copied": true
+    }
+  ]
+}
